@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Neha Singhal | Hydroclimatology & Geospatial Analytics</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text-main: #1a202c;
+      --text-muted: #4a5568;
+      --accent: #1e4e79;
+      --accent-light: #ebf4ff;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem 5rem;
+    }
+
+    /* Header / Hero */
+    header {
+      margin-bottom: 3.5rem;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 2.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      margin-bottom: 0.35rem;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .bio {
+      font-size: 1rem;
+      color: var(--text-muted);
+      max-width: 740px;
+      margin-bottom: 1.5rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-main);
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: #163b5c;
+      color: #ffffff;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 3.5rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    /* Project Cards */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.75rem;
+      transition: border-color 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: #cbd5e0;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      background: var(--accent-light);
+      color: var(--accent);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      margin-bottom: 1rem;
+    }
+
+    .metrics {
+      background: #f8fafc;
+      border-left: 3px solid var(--accent);
+      padding: 0.65rem 1rem;
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+
+    /* Skills & Education */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+
+    .info-box h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      color: var(--text-main);
+    }
+
+    .info-box ul {
+      list-style: none;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .info-box li {
+      margin-bottom: 0.5rem;
+    }
+
+    .info-box li strong {
+      color: var(--text-main);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 2.25rem 1.15rem 3.5rem;
+      }
+      h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+      <h1>Dr. Neha Singhal</h1>
+      <div class="subtitle">Ph.D. in Water Science & Technology | Hydroclimatology & Geospatial Analytics</div>
+      <p class="bio">
+        Hydroclimatologist and geospatial researcher specializing in extreme rainfall distribution modeling, 
+        multi-indicator drought vulnerability assessment, satellite flood inundation mapping, and field-scale 
+        soil moisture regimes using Python, R, Google Earth Engine, and GIS.
+      </p>
+      <div class="links">
+        <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-primary">Email Me</a>
+        <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+        <a href="https://github.com/YOUR_GITHUB" target="_blank" rel="noopener" class="btn">GitHub</a>
+        <a href="YOUR_DRIVE_CV_LINK" target="_blank" rel="noopener" class="btn">Download CV (PDF)</a>
+      </div>
+    </header>
+
+    <!-- FEATURED PROJECTS -->
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="card">
+          <div class="card-header">
+            <h3>2025 Eastern Rajasthan Flood & Agricultural Impact Assessment</h3>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Google Earth Engine</span>
+            <span class="tag">Sentinel-1 SAR</span>
+            <span class="tag">ESA WorldCover</span>
+            <span class="tag">Disaster Analytics</span>
+          </div>
+          <p>
+            Mapped surface water inundation across Eastern Rajasthan during the 2025 monsoon flood event using 
+            multi-temporal Sentinel-1 C-band Synthetic Aperture Radar (SAR) imagery and intersected flood extents 
+            with ESA WorldCover cropland layers to assess agricultural exposure.
+          </p>
+          <div class="metrics">
+            <strong>Key Findings:</strong> Quantified <strong>488.35 sq. km</strong> of total inundated area and 
+            <strong>33,326.71 hectares</strong> of affected agricultural cropland.
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card">
+          <div class="card-header">
+            <h3>Machine Learning-Based Composite Drought Index (Karnataka)</h3>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Machine Learning (CART)</span>
+            <span class="tag">CHIRPS SPI</span>
+            <span class="tag">MODIS NDVI & ESI</span>
+            <span class="tag">Groundwater (SWLI)</span>
+          </div>
+          <p>
+            Developed an integrated composite drought index for Karnataka using the Classification and Regression Tree (CART) 
+            algorithm. Synthesized meteorological, agricultural, hydrological, and evaporative stress indicators—CHIRPS SPI, 
+            MODIS NDVI, Evaporative Stress Index (ESI), and Standardized Water Level Index (SWLI)—and validated outputs 
+            against official government drought declarations.
+          </p>
+          <div class="metrics">
+            <strong>Output:</strong> Manuscript submitted for peer-reviewed publication; validated multi-sensor satellite 
+            indices against ground-truth administrative drought records.
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card">
+          <div class="card-header">
+            <h3>25-Year Grid-Level Extreme Rainfall Tail Analysis</h3>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Python (xarray, imdlib)</span>
+            <span class="tag">R (ggplot2)</span>
+            <span class="tag">Hydroclimatology</span>
+            <span class="tag">Extreme Value Analysis</span>
+          </div>
+          <p>
+            Extracted and analyzed 25 years of high-resolution IMD gridded daily rainfall records across Karnataka to 
+            evaluate spatial and seasonal shifts in extreme wet tails (90th and 95th percentiles) and dry tails 
+            (10th and 15th percentiles) tailored to local agro-climatic zones.
+          </p>
+          <div class="metrics">
+            <strong>Technical Approach:</strong> Replaced static millimeter thresholds with agro-climatic zone- and 
+            season-specific percentile thresholds to capture localized hydroclimatic risk.
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="card">
+          <div class="card-header">
+            <h3>Urban Rooftop Solar Photovoltaic (PV) Potential Modeling</h3>
+          </div>
+          <div class="tag-row">
+            <span class="tag">GIS</span>
+            <span class="tag">Solar Radiation Modeling</span>
+            <span class="tag">Urban Sustainability</span>
+          </div>
+          <p>
+            Conducted a spatial assessment of rooftop solar PV generation potential for Anushaktinagar, Mumbai, 
+            evaluating building footprint geometry, usable roof area, and solar insolation constraints to support 
+            decentralized clean energy planning.
+          </p>
+          <div class="metrics">
+            <strong>Scope:</strong> Neighborhood-scale geospatial energy modeling integrating building footprints and 
+            site-specific solar irradiance parameters.
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SKILLS & EDUCATION -->
+    <section id="background">
+      <h2>Technical Skills & Education</h2>
+      <div class="two-col">
+        <div class="info-box">
+          <h3>Core Technical Stack</h3>
+          <ul>
+            <li><strong>Programming:</strong> Python (xarray, rioxarray, imdlib, pandas), R (ggplot2, statistical modeling)</li>
+            <li><strong>Geospatial & Cloud:</strong> Google Earth Engine (GEE), QGIS / ArcGIS, Sentinel-1 SAR, MODIS, CHIRPS</li>
+            <li><strong>Domain Expertise:</strong> Drought Vulnerability Assessment, Extreme Rainfall Modeling, Field-Scale Soil Moisture Regimes, CART Machine Learning</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h3>Academic Background</h3>
+          <ul>
+            <li><strong>Ph.D. in Water Science & Technology</strong><br>Specialization: Drought Vulnerability Assessment & Hydroclimatology</li>
+            <li><strong>M.Tech. in Soil and Water Engineering</strong></li>
+            <li><strong>B.Tech. / Bachelor's in Agricultural Engineering</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Dr. Neha Singhal · Mumbai, India · Available for Research, Geospatial Analytics & Consulting Roles
+    </footer>
+  </div>
+
+</body>
+</html>
