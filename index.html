@@ -238,7 +238,57 @@
         font-size: 1.75rem;
       }
     }
+
+    /* Publications */
+    .pub-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .pub-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+    }
+
+    .pub-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 0.3rem;
+    }
+
+    .pub-meta {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0.45rem;
+    }
+
+    .pub-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.15rem 0.55rem;
+      border-radius: 4px;
+      background: var(--accent-light);
+      color: var(--accent);
+      margin-right: 0.5rem;
+    }
+
+    .pub-link {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .pub-link:hover {
+      text-decoration: underline;
+    }
   </style>
+  
 </head>
 <body>
 
@@ -256,6 +306,7 @@
         <a href="mailto:singhal.n96@gmail.com" class="btn btn-primary">Email Me</a>
         <a href="https://www.linkedin.com/in/dr-neha-singhal-phd-438276152/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
         <a href="https://github.com/singhaln96" target="_blank" rel="noopener" class="btn">GitHub</a>
+        <a href="https://www.researchgate.net/profile/Neha-Singhal-12?ev=hdr_xprf" target="_blank" rel="noopener" class="btn">ResearchGate</a>
         <a href="https://drive.google.com/file/d/1f8Eo_j75vUMbmtcF4znE_LAtZjt_zZxL/view?usp=drive_link" target="_blank" rel="noopener" class="btn">Download CV (PDF)</a>
       </div>
     </header>
@@ -334,6 +385,68 @@
           </div>
         </article>
 
+        <!-- PUBLICATIONS -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <div class="pub-list">
+
+        <!-- 2026 Submitted Manuscript -->
+        <div class="pub-item">
+          <div class="pub-title">Development of a Machine Learning-Based Composite Drought Index Using Multi-Sensor Remote Sensing and Hydrological Indicators</div>
+          <div class="pub-meta">
+            <strong>Singhal, N.</strong> et al. (2026). <em>Submitted for Peer Review</em>.
+          </div>
+          <span class="pub-badge">Under Review</span>
+        </div>
+
+        <!-- 1. Nov 2024 -->
+        <div class="pub-item">
+          <div class="pub-title">Drought assessment through multiple indicators for Karnataka state, India</div>
+          <div class="pub-meta">
+            <strong>Singhal, N.</strong>, Khanna, M. et al. (2024). <em>Environmental Monitoring and Assessment</em>.
+          </div>
+          <span class="pub-badge">Journal Article</span>
+        </div>
+
+        <!-- 2. Dec 2023 -->
+        <div class="pub-item">
+          <div class="pub-title">Trend Analysis of Seasonal Drought in Northern Karnataka, India</div>
+          <div class="pub-meta">
+            <strong>Singhal, N.</strong>, Khanna, M. et al. (2023). <em>International Journal of Environment and Climate Change</em>.
+          </div>
+          <span class="pub-badge">Journal Article</span>
+        </div>
+
+        <!-- 3. June 2022 -->
+        <div class="pub-item">
+          <div class="pub-title">Impact of moisture regimes on yield and soil microbial population in pea (<em>Pisum sativum</em>)</div>
+          <div class="pub-meta">
+            <strong>Singhal, N.</strong>, Siag, M. at al. (2022). <em>The Indian Journal of Agricultural Sciences</em>.
+          </div>
+          <span class="pub-badge">Journal Article</span>
+        </div>
+
+        <!-- 4. Sept 2021 -->
+        <div class="pub-item">
+          <div class="pub-title">Assessment of growth parameters and yield of pea (<em>Pisum sativum</em>) under different irrigation methods</div>
+          <div class="pub-meta">
+            <strong>Singhal, N.</strong>, Sharma, P. et al. (2021). <em>The Indian Journal of Agricultural Sciences</em>.
+          </div>
+          <span class="pub-badge">Journal Article</span>
+        </div>
+
+        <!-- 5. July 2018 -->
+        <div class="pub-item">
+          <div class="pub-title">Impact of Different Irrigation Methods on Microbial Activity in Chickpea Crop</div>
+          <div class="pub-meta">
+            <strong>Singhal, N.</strong>, Sharma, P., Siag, M. et al. (2018). <em>International Journal of Current Microbiology and Applied Sciences</em>.
+          </div>
+          <span class="pub-badge">Journal Article</span>
+        </div>
+
+      </div>
+    </section>
+
       </div>
     </section>
 
@@ -344,16 +457,17 @@
         <div class="info-box">
           <h3>Core Technical Stack</h3>
           <ul>
-            <li><strong>Programming:</strong> Python (xarray, rioxarray, imdlib, pandas), R (ggplot2, statistical modeling)</li>
-            <li><strong>Geospatial & Cloud:</strong> Google Earth Engine (GEE), QGIS / ArcGIS, Sentinel-1 SAR, MODIS, CHIRPS</li>
-            <li><strong>Domain Expertise:</strong> Drought Vulnerability Assessment, Extreme Rainfall Modeling, Field-Scale Soil Moisture Regimes, CART Machine Learning</li>
+            <li><strong>Programming:</strong> Python (xarray, imdlib, pandas, scikit-learn), R (ggplot2, statistical modeling)</li>
+            <li><strong>Geospatial & Cloud:</strong> Google Earth Engine (GEE), QGIS / ArcGIS, Sentinel-1 SAR, MODIS, CHIRPS, ESI</li>
+            <li><strong>Data format:</strong> TIFF, DBF, NetCDF, KML, SHP</li>
+            <li><strong>Domain Expertise:</strong> Drought Vulnerability Assessment, Extreme Rainfall Modeling, Field-Scale Soil Moisture Regimes, Machine Learning</li>
           </ul>
         </div>
         <div class="info-box">
           <h3>Academic Background</h3>
           <ul>
             <li><strong>Ph.D. in Water Science & Technology</strong><br>Specialization: Drought Vulnerability Assessment & Hydroclimatology</li>
-            <li><strong>M.Tech. in Soil and Water Engineering</strong></li>
+            <li><strong>M.Tech. in Soil and Water Engineering</strong><br>Specialization: Field based soil moisture and yield assessment</li>
             <li><strong>B.Tech. in Agricultural Engineering</strong></li>
           </ul>
         </div>
