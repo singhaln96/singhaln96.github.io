@@ -4,16 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dr. Neha Singhal | Hydroclimatology & Geospatial Analytics</title>
-  .card-img {
-      width: 100%;
-      max-height: 360px;
-      object-fit: contain;
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      margin-bottom: 1rem;
-      display: block;
-    }
   <style>
     :root {
       --bg: #fafafa;
@@ -173,6 +163,17 @@
       color: var(--accent);
     }
 
+    .card-img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
     .card p {
       color: var(--text-muted);
       font-size: 0.96rem;
@@ -185,6 +186,55 @@
       padding: 0.65rem 1rem;
       font-size: 0.92rem;
       color: var(--text-main);
+    }
+
+    /* Publications */
+    .pub-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .pub-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+    }
+
+    .pub-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 0.3rem;
+    }
+
+    .pub-meta {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0.45rem;
+    }
+
+    .pub-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.15rem 0.55rem;
+      border-radius: 4px;
+      background: var(--accent-light);
+      color: var(--accent);
+      margin-right: 0.5rem;
+    }
+
+    .pub-link {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .pub-link:hover {
+      text-decoration: underline;
     }
 
     /* Skills & Education */
@@ -238,57 +288,7 @@
         font-size: 1.75rem;
       }
     }
-
-    /* Publications */
-    .pub-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-
-    .pub-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.25rem 1.5rem;
-    }
-
-    .pub-title {
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text-main);
-      margin-bottom: 0.3rem;
-    }
-
-    .pub-meta {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-bottom: 0.45rem;
-    }
-
-    .pub-badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 0.15rem 0.55rem;
-      border-radius: 4px;
-      background: var(--accent-light);
-      color: var(--accent);
-      margin-right: 0.5rem;
-    }
-
-    .pub-link {
-      font-size: 0.88rem;
-      font-weight: 500;
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .pub-link:hover {
-      text-decoration: underline;
-    }
   </style>
-  
 </head>
 <body>
 
@@ -296,7 +296,7 @@
     <!-- HEADER -->
     <header>
       <h1>Dr. Neha Singhal</h1>
-      <div class="subtitle">Ph.D. in Water Science & Technology | Hydroclimatology & Geospatial Analytics</div>
+      <div class="subtitle">Ph.D. in Water Science &amp; Technology | Hydroclimatology &amp; Geospatial Analytics</div>
       <p class="bio">
         Hydroclimatologist and geospatial researcher specializing in extreme rainfall distribution modeling, 
         multi-indicator drought vulnerability assessment, satellite flood inundation mapping, and field-scale 
@@ -319,7 +319,7 @@
         <!-- Project 1 -->
         <article class="card">
           <div class="card-header">
-            <h3>2025 Eastern Rajasthan Flood & Agricultural Impact Assessment</h3>
+            <h3>2025 Eastern Rajasthan Flood &amp; Agricultural Impact Assessment</h3>
           </div>
           <div class="tag-row">
             <span class="tag">Google Earth Engine</span>
@@ -327,7 +327,7 @@
             <span class="tag">ESA WorldCover</span>
             <span class="tag">Disaster Analytics</span>
           </div>
-          <img src="flood-map.png" alt="2025 Eastern Rajasthan Sentinel-1 SAR Flood Inundation Map" class="card-img" />
+          <!-- Add your image tag here if you uploaded one: <img src="your-image.png" alt="..." class="card-img" /> -->
           <p>
             Mapped surface water inundation across Eastern Rajasthan during the 2025 monsoon flood event using 
             multi-temporal Sentinel-1 C-band Synthetic Aperture Radar (SAR) imagery and intersected flood extents 
@@ -347,10 +347,9 @@
           <div class="tag-row">
             <span class="tag">Machine Learning (CART)</span>
             <span class="tag">CHIRPS SPI</span>
-            <span class="tag">MODIS NDVI & ESI</span>
+            <span class="tag">MODIS NDVI &amp; ESI</span>
             <span class="tag">Groundwater (SWLI)</span>
           </div>
-          <img src="flow-chart-depicting-the-methodology_W640.jpg" alt="Flow Chart" class="card-img" />
           <p>
             Developed an integrated composite drought index for Karnataka using the Classification and Regression Tree (CART) 
             algorithm. Synthesized meteorological, agricultural, hydrological, and evaporative stress indicators—CHIRPS SPI, 
@@ -385,7 +384,10 @@
           </div>
         </article>
 
-        <!-- PUBLICATIONS -->
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
     <section id="publications">
       <h2>Publications</h2>
       <div class="pub-list">
@@ -421,7 +423,7 @@
         <div class="pub-item">
           <div class="pub-title">Impact of moisture regimes on yield and soil microbial population in pea (<em>Pisum sativum</em>)</div>
           <div class="pub-meta">
-            <strong>Singhal, N.</strong>, Siag, M. at al. (2022). <em>The Indian Journal of Agricultural Sciences</em>.
+            <strong>Singhal, N.</strong>, Siag, M. et al. (2022). <em>The Indian Journal of Agricultural Sciences</em>.
           </div>
           <span class="pub-badge">Journal Article</span>
         </div>
@@ -447,27 +449,24 @@
       </div>
     </section>
 
-      </div>
-    </section>
-
     <!-- SKILLS & EDUCATION -->
     <section id="background">
-      <h2>Technical Skills & Education</h2>
+      <h2>Technical Skills &amp; Education</h2>
       <div class="two-col">
         <div class="info-box">
           <h3>Core Technical Stack</h3>
           <ul>
-            <li><strong>Programming:</strong> Python (xarray, imdlib, pandas, scikit-learn), R (ggplot2, statistical modeling)</li>
-            <li><strong>Geospatial & Cloud:</strong> Google Earth Engine (GEE), QGIS / ArcGIS, Sentinel-1 SAR, MODIS, CHIRPS, ESI</li>
-            <li><strong>Data format:</strong> TIFF, DBF, NetCDF, KML, SHP</li>
+            <li><strong>Programming:</strong> Python (xarray, rioxarray, imdlib, pandas, scikit-learn), R (ggplot2, statistical modeling)</li>
+            <li><strong>Geospatial &amp; Cloud:</strong> Google Earth Engine (GEE), QGIS / ArcGIS, Sentinel-1 SAR, MODIS, CHIRPS, ESI</li>
+            <li><strong>Data Formats:</strong> TIFF, DBF, NetCDF, KML, SHP</li>
             <li><strong>Domain Expertise:</strong> Drought Vulnerability Assessment, Extreme Rainfall Modeling, Field-Scale Soil Moisture Regimes, Machine Learning</li>
           </ul>
         </div>
         <div class="info-box">
           <h3>Academic Background</h3>
           <ul>
-            <li><strong>Ph.D. in Water Science & Technology</strong><br>Specialization: Drought Vulnerability Assessment & Hydroclimatology</li>
-            <li><strong>M.Tech. in Soil and Water Engineering</strong><br>Specialization: Field based soil moisture and yield assessment</li>
+            <li><strong>Ph.D. in Water Science &amp; Technology</strong><br>Specialization: Drought Vulnerability Assessment &amp; Hydroclimatology</li>
+            <li><strong>M.Tech. in Soil and Water Engineering</strong><br>Specialization: Field-based soil moisture and yield assessment</li>
             <li><strong>B.Tech. in Agricultural Engineering</strong></li>
           </ul>
         </div>
@@ -475,7 +474,7 @@
     </section>
 
     <footer>
-      Dr. Neha Singhal · Mumbai, India · Available for Research, Geospatial Analytics & Consulting Roles
+      Dr. Neha Singhal · Mumbai, India · Available for Research, Geospatial Analytics &amp; Consulting Roles
     </footer>
   </div>
 
